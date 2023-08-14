@@ -1,5 +1,7 @@
 ## ComfortableMexicanSofa - Rails CMS Engine
 
+ComfortableMexicanSofa has been dormant since 2020.  It has been revived with [Occams](https://github.com/avonderluft/occams), which is active as of August 2023.
+
 ### Getting Started
 
 * [Installation and Setup](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Installation-and-Setup)
