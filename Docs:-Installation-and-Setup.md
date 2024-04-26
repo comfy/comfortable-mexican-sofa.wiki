@@ -1,3 +1,5 @@
+Note: Comfy has been inactive for awhile but has been revived in the [Occams project](https://github.com/avonderluft/occams).
+
 ## Dependencies
 
 * Rails 5.2 or 6.0
